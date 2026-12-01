@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Списък със задачи</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Списък със задачи</h1>
+
+    <form id="add-form" class="add-form">
+      <label for="title">Нова задача</label>
+      <input id="title" type="text" autocomplete="off">
+      <button type="submit">Добави</button>
+    </form>
+    <div id="tasks-container">
+      <h2 id="tasks-title">Задачи:</h2>
+      <ul id="task-list" class="task-list"></ul>
+      <h2 id="completed-tasks-title">Завършени задачи:</h2>
+      <ul id="completed-task-list" class="task-list"></ul>
+    </div>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
